@@ -1,0 +1,230 @@
+*{
+    border-collapse: collapse;
+}
+
+
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.raleway {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+
+body{
+    background-color: white;
+    color: #8987A1;
+    font-family: "Raleway", sans-serif;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.header-div{
+    .tab{
+        width: calc(100% - 224px);
+        max-width: 1216px;
+        margin: 0 auto;
+        header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            img{
+                width: 170px;
+                height: 37px;
+                margin-top: 31px;                
+
+            }
+            ul{
+                display: flex;
+                align-items: center;
+                justify-content: space-around;
+                width: 500px;
+                height: 60px;
+                border-radius: 20px;
+                border-width: 1px;
+                border: 1px solid #ffff;
+                background-color: white;
+                margin-top: 31px;
+                li{
+                    align-content: center;
+                    .home{
+                        width: 46px;
+                        height: 24px;
+                        font-family: "Inter", sans-serif;
+                        font-weight: 700;
+                        font-style: Bold;
+                        font-size: 16px;
+                        line-height: 150%;
+                        letter-spacing: 0%;
+                        color:#252432;
+
+                        
+
+                    }
+                    
+
+                
+                }
+            }
+            .tab-btn{
+                
+                .btn2,
+                .btn1{
+                    width: 120px;
+                    height: 48px;
+                    font-family: "Raleway", sans-serif;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    line-height: 150%;
+                    letter-spacing: 0%;
+                    margin-top: 31px;
+                    border-radius: 10px;
+                    cursor: pointer;
+                }
+                .btn1{
+                    border: 1px solid rgb(255, 255, 255);
+
+                }
+                .btn2{
+                    font-family: "Raleway", sans-serif;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 16px;
+                    line-height: 150%;
+                    letter-spacing: 0%;
+                    text-align: center;
+                    color: white;
+                    background-color: #4E47FF;
+                    border: 1px solid #4E47FF;
+                }
+            }
+        }
+    }
+    .introduction{
+        position: relative;
+        .main-txt{
+            position: absolute;
+            width: 764px;
+            height: 219px;
+            top: 150px;
+            left: 350px;
+            font-family: "Raleway", sans-serif;
+            font-weight: 700;
+            font-size: 73.34px;
+            line-height: 100%;
+            text-align: center;
+            align-content: center;
+            color: #252432;
+        }
+        img{
+            position: absolute;
+            right: 300px;
+            left: 90px;
+            z-index: -1;
+            width: 1290px;
+            height: 1400px;
+            top: -90px;
+            
+
+        }
+        .btn3{
+            position: absolute;
+            width: 211px;
+            height: 60px;
+            top: 443px;
+            left: 615px;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color:  #252432;
+            border: 1px solid  #252432;
+            color: white;
+            span{
+                width: 95px;
+                height: 24px;
+                font-family: "Raleway", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 16px;
+                line-height: 150%;
+                letter-spacing: 0%;
+                text-align: center;
+
+
+            }
+
+
+
+        }
+    }
+}
+
+.info{
+    img{
+        width: 24px;
+        height: 24px;
+        margin-left: 26px;
+        margin-top: 29px;
+    }
+    h2{
+        position: absolute;
+        width: 354px;
+        height: 72px;
+        top: 658px;
+        left: 112px;
+        font-family: "Raleway", sans-serif;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 60px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        color: #252432;
+    }
+    .web-d{
+        position: absolute;
+        width: 280px;
+        height: 252px;
+        top: 762px;
+        left: 112px; 
+        top: 762px;
+        left: 112px;
+        border-radius: 10px;
+        border-width: 1px;
+        border: 1px solid #2B2B2B
+;
+
+        h3{
+            width: 115px;
+            height: 24px;
+            font-family: "Inter", sans-serif;
+            font-weight: 600;
+            font-style: Semi Bold;
+            font-size: 20px;
+            line-height: 120%;
+            letter-spacing: 0%;
+            color: #252432;
+            margin-top: 29px;
+            margin-bottom: 18px;
+            margin-left: 26px;
+        }
+        p{
+            width: 231px;
+            height: 84px;
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 14px;
+            line-height: 150%;
+            letter-spacing: 0%;
+            margin-left: 26px;
+        }
+    }
+}
