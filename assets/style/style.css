@@ -39,7 +39,8 @@ body{
             img{
                 width: 170px;
                 height: 37px;
-                margin-top: 31px;                
+                margin-top: 31px; 
+                cursor: pointer;               
 
             }
             ul{
@@ -55,6 +56,7 @@ body{
                 margin-top: 31px;
                 li{
                     align-content: center;
+                    cursor: pointer;
                     .home{
                         width: 46px;
                         height: 24px;
@@ -168,7 +170,8 @@ body{
 }
 
 .info{
-    img{
+    
+    .logo{
         width: 24px;
         height: 24px;
         margin-left: 26px;
@@ -187,44 +190,112 @@ body{
         line-height: 120%;
         letter-spacing: 0%;
         color: #252432;
+        margin-left: 200px;
     }
-    .web-d{
+            h3{
+                width: 115px;
+                height: 24px;
+                font-family: "Inter", sans-serif;
+                font-weight: 600;
+                font-style: Semi Bold;
+                font-size: 20px;
+                line-height: 120%;
+                letter-spacing: 0%;
+                color: #252432;
+                margin-top: 29px;
+                margin-bottom: 18px;
+                margin-left: 26px;
+            }
+            p{
+                width: 231px;
+                height: 84px;
+                font-family: "Inter", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 14px;
+                line-height: 150%;
+                letter-spacing: 0%;
+                margin-left: 26px;
+            }
+    .segments{
         position: absolute;
-        width: 280px;
-        height: 252px;
-        top: 762px;
-        left: 112px; 
         top: 762px;
         left: 112px;
-        border-radius: 10px;
-        border-width: 1px;
-        border: 1px solid #2B2B2B
-;
+        width: 1180px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        text-align: justify;
+        margin-left: 200px;
 
+        > div{
+            width: 280px;
+            height: 252px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border: 1px solid #2B2B2B;
+            background-color: white;
+            
+        }
         h3{
-            width: 115px;
-            height: 24px;
+            width: 223px;
+            height: 30px;
             font-family: "Inter", sans-serif;
             font-weight: 600;
             font-style: Semi Bold;
-            font-size: 20px;
+            font-size: 19.77px;
             line-height: 120%;
             letter-spacing: 0%;
-            color: #252432;
-            margin-top: 29px;
             margin-bottom: 18px;
-            margin-left: 26px;
         }
-        p{
-            width: 231px;
-            height: 84px;
-            font-family: "Inter", sans-serif;
-            font-weight: 400;
-            font-style: Regular;
-            font-size: 14px;
-            line-height: 150%;
-            letter-spacing: 0%;
-            margin-left: 26px;
+
+        .webflow{
+            position: relative;
+            width: 580px;
+            height: 252px;
+            border-radius: 10px;
+            border: 1px solid #2B2B2B;
+
+            img:last-child{
+                position: absolute;
+                top: 50%;
+                right: 32px;
+                width: 220px;
+                height: 214px;
+                margin: 0;
+                transform: translateY(-50%);
+                border-radius: 5px;
+                background: #5B54FF;
+            }
+            .logo{
+                width: 44px;
+                height: 44px;
+                margin-left: 26px;
+                margin-top: 29px;
+                
+            }
+
+
+        }
+        .E-commerce{
+            position: absolute;
+            width: 280px;
+            height: 536px;
+            top: -1px;
+            left: 900px;
+            opacity: 1;
+            border-radius: 10px;
+            border-width: 1px;
+            img:last-child{
+                position: absolute;
+                width: 238px;
+                height: 257px;
+                top: 250px;
+                left: 24px;
+                
+
+            }
+
         }
     }
 }
