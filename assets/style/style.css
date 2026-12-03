@@ -316,7 +316,7 @@ body{
     width: 409px;
     height: 83px;
     opacity: 1;
-    top: 1422px;
+    top: 1360px;
     left: 716px;
     right: 516px;
     border-radius: 22px;
@@ -382,6 +382,7 @@ body{
         line-height: 120%;
         letter-spacing: 0%;
         color: #252432;
+        margin-bottom: 20px;
     }
     p{
         position: absolute;
@@ -392,7 +393,7 @@ body{
         font-family: "Inter", sans-serif;
         font-weight: 400;
         font-style: normal;
-        font-size: 14px;
+        font-size: 16px;
         line-height: 150%;
         letter-spacing: 0%;
 
@@ -410,11 +411,12 @@ body{
     left: 632px;
     border-radius: 20px;
     margin-left: 200px;
+
     h3{
         position: absolute;
         width: 271px;
         height: 36px;
-        top: -20px;
+        top: -30px;
         left: -5px;
         font-family: "Raleway", sans-serif;
         font-weight: 700;
@@ -434,7 +436,7 @@ body{
         font-family: "Inter", sans-serif;
         font-weight: 400;
         font-style: normal;
-        font-size: 14px;
+        font-size: 16px;
         line-height: 150%;
         letter-spacing: 0%;
 
@@ -443,7 +445,7 @@ body{
     }
     ul{
         position: absolute;
-        top: 90px;
+        top: 120px;
         left: 0;
         width: 520px;
         display: flex;
@@ -451,7 +453,7 @@ body{
         font-family: "Inter", sans-serif;
         font-weight: 400;
         font-style: normal;
-        font-size: 14px;
+        font-size: 20px;
         line-height: 150%;
         letter-spacing: 0;
         .first{
@@ -528,4 +530,81 @@ body{
     }
     
 
+}
+
+.schedule{
+    position: absolute;
+    width: 387px;
+    height: 238px;
+    top: 1750px;
+    left: 313px;
+    border-radius: 20px;
+    border-width: 1px;
+    h3{
+        width: 243px;
+        height: 82px;
+        top: 2887px;
+        left: 239px;
+        font-family: "Raleway", sans-serif;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 34px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        color: #252432;
+
+    }
+    .button{
+        width: 335px;
+        height: 60px;
+        top: 3000px;
+        left: 239px;
+        border-radius: 10px;
+        font-family: "Raleway", sans-serif;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0%;
+        text-align: center;
+        background: #4E47FF;
+        color: #FFFFFF;
+        border: 1px solid #4E47FF;
+        margin-top: 30px;
+
+
+
+
+    }
+
+}
+
+.questions{
+    .title{
+        h2{
+
+        }
+        img{
+
+        }
+
+    }
+    .FAQ{
+        ul{
+            li{
+                li:first-child{
+                    P{
+
+                    }
+                    span{
+
+                    }
+                }
+                img{
+
+                }
+            }
+        }
+
+    }
 }
